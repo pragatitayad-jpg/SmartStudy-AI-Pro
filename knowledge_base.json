@@ -1,0 +1,26 @@
+[
+  {
+    "topic": "Python Programming",
+    "content": "Python is a high-level, beginner-friendly programming language used in automation, web development, data analysis, artificial intelligence and machine learning. Variables store values. Common data types include integers, floats, strings, booleans, lists, tuples and dictionaries. Functions organize reusable instructions. A list is an ordered and changeable collection."
+  },
+  {
+    "topic": "SQL Basics",
+    "content": "SQL stands for Structured Query Language. It is used to manage and retrieve data in relational databases. SELECT retrieves records, INSERT adds records, UPDATE modifies records, and DELETE removes records. WHERE filters rows based on a condition. GROUP BY groups rows for aggregate calculations. ORDER BY sorts query results."
+  },
+  {
+    "topic": "Excel and Spreadsheets",
+    "content": "Microsoft Excel is a spreadsheet application used to organize, calculate and analyse data. A cell is the intersection of a row and a column. SUM adds values, AVERAGE calculates the mean, MIN returns the smallest value, MAX returns the largest value, COUNT counts numeric cells, and IF returns results based on a condition. Absolute references such as $A$1 remain fixed when copied."
+  },
+  {
+    "topic": "Data Science",
+    "content": "Data Science combines statistics, programming and domain knowledge to extract useful insights from data. A typical workflow includes defining a problem, collecting data, cleaning data, exploring patterns, building a model, evaluating results and communicating findings. Data cleaning handles missing, duplicate, inconsistent or incorrect values. The median is often less affected by extreme values than the mean."
+  },
+  {
+    "topic": "Data Visualization",
+    "content": "Data visualization presents information through charts and graphs. Bar charts compare categories, line charts show trends over time, and pie charts show parts of a whole. Good visualizations use clear labels, appropriate scales and suitable chart types. Avoid unnecessary decoration and misleading axes. The goal is to communicate patterns and insights clearly."
+  },
+  {
+    "topic": "Artificial Intelligence and Machine Learning",
+    "content": "Artificial Intelligence is a field focused on computer systems performing tasks that commonly require human intelligence. Machine Learning is a branch of AI in which systems learn patterns from data. Supervised learning uses labeled examples, while unsupervised learning looks for patterns in data without target labels. A model should be evaluated on data it did not train on."
+  }
+]
